@@ -1,0 +1,57 @@
+<user001\NFS\progs>UIv1
+myProgTest>
+<user001\NFS>>
+<user002\NFS>>
+<user001\NFS\UIv1\commands>[always]
+#Send commands always. (copy to local database)
+
+[alwayso]
+#Send commands always, but not send if offline.
+
+[once]
+#Send commands once, online required.
+
+#Remove only with command: UIv1 uninstall
+#Disable only with command: UIv1 disable>
+<user001\NFS\myProgTest\commands>[always]
+#Send commands always. (copy to local database)
+
+[alwayso]
+#Send commands always, but not send if offline.
+
+[once]
+#Send commands once, online required.>
+<user001\NFS\UIv1\config>update=allow (deny)
+
+#The "status" and properties was ignored by all "UI" versions!>
+<user001\NFS\UIv1\log>>
+<user001\NFS\myProgTest\config>status=active (deactive)
+update=allow (deny)>
+<user002\NFS\progs>UIv1
+myProgTest>
+<user002\NFS\UIv1\commands>[always]
+#Send commands always. (copy to local database)
+
+[alwayso]
+#Send commands always, but not send if offline.
+
+[once]
+#Send commands once, online required.
+
+#Remove only with command: UIv1 uninstall
+#Disable only with command: UIv1 disable>
+<user002\NFS\myProgTest\commands>[always]
+#Send commands always. (copy to local database)
+
+[alwayso]
+#Send commands always, but not send if offline.
+
+[once]
+#Send commands once, online required.>
+<user002\NFS\UIv1\config>update=allow (deny)
+
+#The "status" and properties was ignored by all "UI" versions!>
+<user002\NFS\UIv1\log>>
+<user002\NFS\myProgTest\config>status=active (deactive)
+update=allow (deny)>
+<user002\NFS\myProgTest\log>>

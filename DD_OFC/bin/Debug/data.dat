@@ -1,0 +1,13 @@
+<fs\l>>
+<fs\r>>
+<fs\c>>
+<fs\bc>#Back command
+Send special command from frogrm to UI
+Authorisation required!
+
+----Example:
+Program111 #Program name
+MyPC-PC #PC name
+programcode1234 #Password to get access to UI commands
+there commands send 
+repeat my commands>
